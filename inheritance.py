@@ -1,0 +1,31 @@
+class Vehical:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
+
+    def start(self):
+        print("Vehical is starting")
+
+    def stop(self):
+        print("Vehical is stopping")
+
+
+class Car(Vehical):
+    def __init__(self, brand, model, year, number_of_doors, number_of_wheels):
+        super().__init__(brand, model, year)
+        self.number_of_doors = number_of_doors
+        self.number_of_wheels = number_of_wheels
+
+
+class Bike(Vehical):
+    def __init__(self, brand, model, year, number_of_wheels):
+        super().__init__(brand, model, year)
+        self.number_of_wheels = number_of_wheels
+
+
+car = Car("Ford", "Focus", 2008, 5, 4)
+bike = Bike("Honda", "Scoopy", 2018, 2)
+
+print(car.__dict__)
+print(bike.__dict__)
